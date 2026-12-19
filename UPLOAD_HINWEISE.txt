@@ -1,0 +1,19 @@
+Website – Waldgenossenschaft Rudersdorf (mit Download-Bereich)
+
+BESTEHENDE WEBSITE AKTUALISIEREN
+Im GitHub-Repository buede74/wgs-rudersdorf-webseite diese drei Dateien ersetzen:
+- index.html
+- styles.css
+- datenschutz.html
+
+Die übrigen Website-Dateien und der Ordner assets sind im Paket enthalten, aber unverändert.
+README.md darf bestehen bleiben. Die vorhandene Domain-Konfiguration (CNAME) bleibt unverändert.
+
+NEUE INSTALLATION
+index.html, styles.css, impressum.html, datenschutz.html, CNAME und den gesamten Ordner assets in das Repository-Hauptverzeichnis hochladen.
+
+DOWNLOADS
+Die drei PDFs werden nicht auf GitHub gespeichert. Die Schaltflächen führen zu den freigegebenen IONOS-HiDrive-Dateien und öffnen einen neuen Tab. Vor Veröffentlichung alle drei Links im privaten Browserfenster prüfen (ohne Anmeldung). Bei Änderung einer Datei darauf achten, dass die Freigabe weiterhin gültig ist.
+
+WICHTIG: Die beiden TXT-Dateien nicht ins öffentliche Repository hochladen.
+Die bisherigen offenen rechtlichen Prüfpunkte bleiben bestehen.

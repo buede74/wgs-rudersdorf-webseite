@@ -1,0 +1,25 @@
+Waldgenossenschaft Rudersdorf – Fertigstellung 18.11.2026
+
+Die vier Website-Dateien und assets/ sind technisch für GitHub Pages vorbereitet.
+Vor Veröffentlichung sind folgende Punkte verbindlich abzuklären:
+
+1. Der Vorstand bestätigt die öffentliche Verwendung von Postanschrift Oststraße 13, 57234 Wilnsdorf und den Namen der drei Vorstandsmitglieder.
+2. Rechtsprüfung: Welche datenschutzrechtliche Grundlage liegt für die öffentliche Website als Körperschaft des öffentlichen Rechts vor? Ist mit GitHub als Hostinganbieter eine Vereinbarung zur Auftragsverarbeitung erforderlich bzw. möglich? Bei ungeklärter Datenübermittlung ggf. anderen Hoster wählen.
+3. Benennung / Kontaktdaten eines nach Art. 37 DSGVO eventuell zwingend bestellten Datenschutzbeauftragten; dann in Datenschutzerklärung ergänzen. Auch prüfen, ob besondere öffentliche Stellen-Regelungen greifen.
+4. Eine zweite unmittelbare Kontaktmöglichkeit (z.B. Telefon) für das Impressum nach § 5 DDG prüfen und ergänzen, wenn rechtlich erforderlich.
+5. Nutzungs-/Veröffentlichungsrechte am Foto der Haubergszeichen von Brigitte Ax bestätigen; Attribution nach Vereinbarung ergänzen.
+6. Sachtexte und Nennung des Vorstands freigeben; die zugrundeliegenden historischen PDFs werden NICHT veröffentlicht. Die drei ausdrücklich für Downloads vorgesehenen Dokumente (Vollmacht, Erhebungsbogen, Satzung) werden über öffentliche HiDrive-Freigaben verlinkt.
+7. Auf GitHub Settings > Pages prüfen, dass Custom domain wgs-rudersdorf.de und Enforce HTTPS aktiv sind.
+
+Quellen zur Prüfung:
+https://www.gesetze-im-internet.de/ddg/__5.html
+https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement
+https://www.ldi.nrw.de/
+https://www.wald-und-holz.nrw.de/
+
+WICHTIG: Dieses Dokument dient als Checkliste. Es ist keine abschließende anwaltliche oder datenschutzrechtliche Freigabe.
+
+Upload: index.html, styles.css, impressum.html, datenschutz.html, CNAME und Ordner assets in das Repository-Hauptverzeichnis. Die Textdatei VOR_VERÖFFENTLICHUNG_PRÜFEN.txt NICHT hochladen.
+
+Ergänzung Dezember 2026: Die drei HiDrive-Freigaben ohne Anmeldung testen, öffentliche Freigabe der vorgesehenen Dokumente prüfen und den ergänzten Datenschutzhinweis zu externen Links überprüfen.

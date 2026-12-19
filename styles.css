@@ -16,3 +16,14 @@
 .brand-logo{height:112px;width:auto;max-width:none;object-fit:contain}
 .brand-name{font-size:clamp(18px,1.65vw,22px);line-height:1.17}
 @media(max-width:760px){.nav{padding-top:10px;padding-bottom:10px}.brand{gap:12px}.brand-logo{height:86px}.brand-name{font-size:17px}}
+
+/* Öffentliche Dokumente */
+#downloads{scroll-margin-top:145px}
+.download-list{display:grid;gap:14px}
+.download-item{background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.download-item h3{font:normal 25px/1.25 Georgia,serif;color:var(--forest);margin:0 0 6px}
+.download-item p{margin:0;color:#526157;font-size:15px}
+.download-item .btn{flex-shrink:0;text-align:center}
+.download-format{display:inline-block;font-size:12px;font-weight:650;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:0 6px;margin-left:6px;vertical-align:1px}
+.download-note{font-size:14px;margin:16px 0 0}
+@media(max-width:760px){#downloads{scroll-margin-top:190px}.download-item{flex-direction:column;align-items:stretch;gap:14px;padding:20px}.download-item .btn{align-self:flex-start}}
