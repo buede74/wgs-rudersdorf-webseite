@@ -27,3 +27,6 @@
 .download-format{display:inline-block;font-size:12px;font-weight:650;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:0 6px;margin-left:6px;vertical-align:1px}
 .download-note{font-size:14px;margin:16px 0 0}
 @media(max-width:760px){#downloads{scroll-margin-top:190px}.download-item{flex-direction:column;align-items:stretch;gap:14px;padding:20px}.download-item .btn{align-self:flex-start}}
+
+/* Direkte Links auf Abschnitte der Datenschutzerklärung */
+.legal [id]{scroll-margin-top:120px}.legal h3{font-size:20px;line-height:1.35;margin:30px 0 10px}.legal section{border-top:1px solid var(--line);margin-top:42px;padding-top:20px}@media(max-width:760px){.legal [id]{scroll-margin-top:155px}}
